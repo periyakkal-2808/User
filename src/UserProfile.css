@@ -1,0 +1,39 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: purple;
+}
+
+.dark {
+  background-color:hsl(240, 100%, 50%);
+  color: red;
+}
+
+.card {
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 4px 8px rgba(184, 32, 32, 0.2);
+  background-color: pink;
+}
+
+input {
+  margin: 10px 0;
+  padding: 8px;
+  width: 90%;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.badge {
+  display: block;
+  margin: 10px;
+  color: rgb(0, 128, 23);
+  font-weight: bold;
+}

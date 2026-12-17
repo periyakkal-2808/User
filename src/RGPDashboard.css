@@ -1,0 +1,27 @@
+.dashboard {
+  text-align: center;
+  margin-top: 40px;
+  font-family: Arial;
+  background-color:gold;
+}
+
+.status-bar {
+  margin: 20px;
+}
+
+input {
+  padding: 8px;
+  margin: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: rgb(196, 10, 10);
+  color: rgb(7, 219, 56);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(98, 21, 199);
+}

@@ -1,0 +1,57 @@
+.registration-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #bd0c68 0%, #e9088b 50%, #01579b 100%);
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+
+.registration-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  border-radius: 12px ;
+  background-color: hwb(140 90% 9%) ;
+  box-shadow: 0 10px 30px rgba(221, 3, 3, 0.25)t;
+}
+
+.college-header {
+  text-align: center;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #e61111;
+  padding-bottom: 15px;
+  
+}
+
+.college-title {
+  color: #0618dc;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.college-subtitle {
+  color: #0c9fe4;
+  margin-top: 4px ;
+}
+
+.submit-btn {
+  margin-top: 24x ;
+  padding: 12px ;
+  font-size: 16px;
+  font-weight: 600 ;
+  background-color: #0b1ddf ;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #e8580a ;
+}
+
+.status-message {
+  margin-top: 16px ;
+  text-align: center;
+  font-weight: 600               
+}

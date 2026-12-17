@@ -1,0 +1,39 @@
+.card {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 10px hsl(0, 63%, 46%);
+  background-color: hwb(21 9% 33%);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 15px;
+  color:aqua;
+}
+
+button {
+  padding: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  color:#ff00dd;
+  background-color:black;
+}
+
+.badge {
+  color: green;
+  font-weight:cursive;
+}
+
+.memberBtn {
+  margin-top: 10px;
+  background-color: blue;
+  color: rgb(157, 160, 162);
+  border: none;
+  padding: 8px ;
+}

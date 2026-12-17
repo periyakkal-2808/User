@@ -1,0 +1,21 @@
+input{
+    width: 50%;
+    margin:2%;
+    border:none;
+}
+form{
+    width:50%;
+    border:10px rgb(234, 97, 199);
+    padding: 3px;
+    margin-left: 10px;
+    background-color: rgb(200, 11, 11);
+    border-radius: 10px;
+}
+button{
+    background-color: rgb(10, 161, 231);
+    color: rgb(10, 223, 85);
+    margin-left: 100px;
+}
+toggle{
+    margin-left: 25%;
+}
